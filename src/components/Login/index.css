@@ -1,0 +1,132 @@
+body {
+    background-color: white;
+}
+
+.login-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f9fafb;
+}
+
+.login-form {
+    background-color: #ffffff;
+    height: 50vh;
+    width: 60vw;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #e5e7eb;
+}
+
+.login-heading-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+}
+
+.login-form-container {
+    width: 60%;
+}
+
+.eye-icon {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.email-input {
+    width: 80%;
+    height: 20px;
+    outline: none;
+    border: 0.5px solid black;
+    padding: 5px;
+}
+
+.password-wrapper {
+    width: 80%;
+    height: 20px;
+    display: flex;
+    justify-content: space-between;
+    border: 0.5px solid black;
+    padding: 5px;
+}
+
+.pwd-input {
+    border: 0px;
+    outline: none;
+    width: 100%;
+}
+
+.error-text {
+    color: red;
+    font-size: 10px;
+}
+
+.login-btn {
+    width: 83%;
+    height: 36px;
+    margin-top: 12px;
+    background-color: #0ab68b;
+    color: black;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+
+}
+
+.login-form-container label {
+    margin-bottom: 5px;
+}
+
+.register-text {
+    font-size: 14px;
+}
+
+.register-text a {
+    color: #0ab68b;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+@media screen and (max-width:768px) {
+    .login-form {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .login-form-container {
+        width: 80%;
+    }
+
+    .email-input {
+        width: 100%;
+    }
+
+    .password-wrapper {
+        width: 100%;
+    }
+
+    .login-btn {
+        width: 100%;
+    }
+
+}

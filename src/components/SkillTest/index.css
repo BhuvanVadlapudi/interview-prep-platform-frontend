@@ -1,0 +1,23 @@
+.each-skill-list-item {
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    width: 40vw;
+    margin: 10px;
+    font-size: 12px;
+    padding: 10px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+
+
+.each-skill-list-item h1 {
+    color: 0ab68b;
+}
+
+@media screen and (max-width : 768px) {
+    .each-skill-list-item {
+        width: 100%;
+    }
+}

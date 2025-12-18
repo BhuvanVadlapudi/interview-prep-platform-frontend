@@ -1,0 +1,111 @@
+.navbar {
+    height: 10vh;
+    width: 100vw;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f9fafb;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.logo {
+    height: 100%;
+    width: 200px;
+}
+
+.navbar-link {
+    font-weight: bold;
+    color: #1f2933;
+    text-decoration: none;
+}
+
+.navbar-right {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 15%;
+}
+
+.logout-btn {
+    height: 30px;
+    width: 80px;
+    background-color: #0ab68b;
+    color: #1f2933;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+/* ---------- DESKTOP (default) ---------- */
+.desktop-logo {
+    display: block;
+    margin-left: 5px;
+}
+
+.mobile-logo {
+    display: none;
+    margin-left: 15px;
+}
+
+.desktop-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.mobile-actions {
+    display: none;
+}
+
+/* ---------- MOBILE (<768px) ---------- */
+@media screen and (max-width: 768px) {
+
+    /* Switch logos */
+    .desktop-logo {
+        display: none;
+    }
+
+    .mobile-logo {
+        display: block;
+    }
+
+    .mobile-logo img {
+        height: 32px;
+        width: 32px;
+    }
+
+    /* Switch actions */
+    .desktop-actions {
+        display: none;
+    }
+
+    .mobile-actions {
+        display: flex;
+        flex-direction: space-evenly;
+        align-items: center;
+        gap: 14px;
+    }
+
+    /* Icon buttons */
+    .icon-btn {
+        background: none;
+        border: none;
+        cursor: pointer;
+        color: #1f2933;
+        padding: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .icon-btn:hover {
+        color: #0ab68b;
+    }
+    .navbar-right {
+        width: 25%;
+    }
+}

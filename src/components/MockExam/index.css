@@ -1,0 +1,96 @@
+.mock-exam-main-container {
+    padding: 10px;
+}
+
+.mock-exam-main-container h1 {
+    font-size: 20px;
+    color: #1f2933;
+}
+
+.mock-timer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #0ab68b;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.exam-display-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    height: 80vh;
+
+}
+
+.qustions-container {
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 90vw;
+    padding: 10px;
+    height: 50vh;
+}
+
+.each-question-container {
+    width: 80vw;
+}
+
+.each-question-container ul {
+    list-style-type: none;
+    margin-left: 0px;
+}
+
+.each-question-container pre {
+    background-color: #1f2933;
+    color: #f9fafb;
+    padding: 5px;
+    height: 20vh;
+    overflow: auto;
+
+}
+
+.prev-btn,
+.next-btn {
+    background-color: #f9fafb;
+    border: 0.5px solid #e5e7eb;
+    cursor: pointer;
+}
+
+.submit-btn {
+
+    height: 36px;
+    margin-top: 20px;
+    background-color: #0ab68b;
+    color: black;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.try-again-btn {
+    height: 36px;
+    margin-top: 12px;
+    background-color: #0ab68b;
+    color: black;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.submit-success {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30vh;
+    font-size: 30px;
+}
