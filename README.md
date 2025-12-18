@@ -28,6 +28,8 @@ InterviewPrep Platform is a MERN stack application that helps users prepare for 
 
 ### Backend
 
+Backend Source : https://github.com/BhuvanVadlapudi/interview-prep-platform-backend
+
 ```bash
 cd Backend
 npm install
